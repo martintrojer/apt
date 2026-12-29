@@ -15,6 +15,23 @@ Homepage: https://github.com/martintrojer/mdroots
 Description: Markdown and org language server and CLI with zero-config root discovery
  mdroots is a markdown and org language server and CLI that discovers notebook roots automatically with no init step, no config, and no root markers. It understands zk, Obsidian, marksman, Foam, Dendron, Logseq, org-mode, and plain relative links.
 
+Package: muzzle
+Version: 0.5.4-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 4280
+Depends: libc6 (>= 2.35)
+Filename: pool/main/m/muzzle/muzzle_0.5.4-1_amd64.deb
+Size: 1507204
+MD5sum: 2c143c98170d9a3b03f49221a1d781b7
+SHA1: 023113406deff659c7281440c2ff5dbc62b1ef5a
+SHA256: ae7fd720a5a48fed3896084b6881f0e04ae9b1df35242bfac6aa2de8f8ea53c8
+Section: utils
+Priority: optional
+Homepage: https://github.com/mu-crew/muzzle
+Description: Per-host admission for heavy commands, with a self-tuning run log
+ muzzle queues heavy commands (builds, tests, lint gates) for a weighted share of a per-host slot budget so parallel agents do not overload the machine, logs every admitted run, and suggests weights from history. No daemon.
+
 Package: vtmux
 Version: 3.8a.1-1
 Architecture: amd64
