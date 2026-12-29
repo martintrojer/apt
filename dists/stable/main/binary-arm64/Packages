@@ -1,3 +1,20 @@
+Package: mdroots
+Version: 0.4.2-1
+Architecture: arm64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 5968
+Depends: libc6 (>= 2.35)
+Filename: pool/main/m/mdroots/mdroots_0.4.2-1_arm64.deb
+Size: 2508624
+MD5sum: 53c85db769cf9d828112645fa3c52298
+SHA1: c76fa60e408a5055dad59f0df6139851f2a849a9
+SHA256: af7afcbbf981b08ebc7b7d07bd846198855a69381ee9ffcf0d1b0b3ef32b85d0
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/mdroots
+Description: Markdown and org language server and CLI with zero-config root discovery
+ mdroots is a markdown and org language server and CLI that discovers notebook roots automatically with no init step, no config, and no root markers. It understands zk, Obsidian, marksman, Foam, Dendron, Logseq, org-mode, and plain relative links.
+
 Package: vtmux
 Version: 3.8a.1-1
 Architecture: arm64
