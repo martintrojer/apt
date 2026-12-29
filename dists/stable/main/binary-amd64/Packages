@@ -124,6 +124,30 @@ Description: i3/sway-compatible Wayland compositor
  It is configured in KDL rather than sway's config syntax; the bundled
  swayward-sway-to-kdl translates an existing sway or i3 config.
 
+Package: swayward
+Version: 26.12.0
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.4.10), libdisplay-info1 (>= 0.1.1), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.21.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libpcre2-8-0 (>= 10.22), libpipewire-0.3-0t64 (>= 0.3.75), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), libwayland-server0, libegl1, python3, mesa-utils | libgl1-mesa-dri
+Recommends: xdg-desktop-portal-gnome, xdg-desktop-portal-gtk, gnome-keyring, xwayland-satellite
+Suggests: waybar, fuzzel, foot, swaylock, swayidle
+Filename: pool/main/s/swayward/swayward_26.12.0_amd64.deb
+Size: 27212626
+MD5sum: 0ee4235682cd718b266c3aea54c7e3c6
+SHA1: ebf839941a1280242f6790fad9a23ae29633905d
+SHA256: ee3370bf64c9b644e3e0d47006c64bc35595c1b6aeb9431f0f83d0f3697f4338
+Section: x11
+Priority: optional
+Homepage: https://github.com/swayward-wm/swayward
+Description: i3/sway-compatible Wayland compositor
+ swayward gives you i3's fully nested container tree on a modern Wayland
+ compositor: splits inside splits, tabbed and stacked containers, marks,
+ criteria, the scratchpad, and sway's IPC protocol on SWAYSOCK for
+ compatible clients and scripts.
+ .
+ It is configured in KDL rather than sway's config syntax; the bundled
+ swayward-sway-to-kdl translates an existing sway or i3 config.
+
 Package: swaywardgreet
 Version: 26.10.0~beta.2
 Architecture: amd64
