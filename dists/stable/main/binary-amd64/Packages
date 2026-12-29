@@ -15,6 +15,23 @@ Homepage: https://github.com/martintrojer/mdroots
 Description: Markdown and org language server and CLI with zero-config root discovery
  mdroots is a markdown and org language server and CLI that discovers notebook roots automatically with no init step, no config, and no root markers. It understands zk, Obsidian, marksman, Foam, Dendron, Logseq, org-mode, and plain relative links.
 
+Package: mu3
+Version: 0.2.5-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 4612
+Depends: libc6 (>= 2.35)
+Filename: pool/main/m/mu3/mu3_0.2.5-1_amd64.deb
+Size: 1813464
+MD5sum: a817f023d840fbd6658f32dfcdbfa9be
+SHA1: 3c72382fa2bfa89f8cf55611d98c3748d01d0732
+SHA256: 3be4c0058e8d4fa55f62fe779b9b84fbb367f22160455998b09f23496739f7a1
+Section: utils
+Priority: optional
+Homepage: https://github.com/mu-crew/mu3
+Description: Durable crew-coordination state machine for T3 Code
+ mu3 adds a durable coordination layer underneath T3 Code: a unit DAG, cross-family review gates, wave and tournament dispositions, git-verified 4-rung landing proof, a default-on Close Guard, and managed fallback worktrees.
+
 Package: mule
 Version: 0.8.3-1
 Architecture: amd64
