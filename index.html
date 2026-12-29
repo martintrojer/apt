@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>martintrojer APT repository</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    pre { background: #f4f4f5; padding: 1rem; overflow-x: auto; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>martintrojer APT repository</h1>
+  <p>Debian and Ubuntu (glibc &ge; 2.35: Ubuntu 22.04+, Debian 12+), <code>amd64</code> and <code>arm64</code>.</p>
+  <p>Available packages: <code>vtmux</code></p>
+  <pre><code>curl -fsSL https://martintrojer.github.io/apt/martintrojer.gpg | sudo tee /usr/share/keyrings/martintrojer.gpg &gt;/dev/null
+cat &lt;&lt;'EOT' | sudo tee /etc/apt/sources.list.d/martintrojer.sources &gt;/dev/null
+Types: deb
+URIs: https://martintrojer.github.io/apt
+Suites: stable
+Components: main
+Signed-By: /usr/share/keyrings/martintrojer.gpg
+EOT
+sudo apt update &amp;&amp; sudo apt install vtmux</code></pre>
+</body>
+</html>

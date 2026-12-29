@@ -1,0 +1,17 @@
+Package: vtmux
+Version: 3.8a.1-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 10484
+Depends: libc6 (>= 2.35)
+Filename: pool/main/v/vtmux/vtmux_3.8a.1-1_amd64.deb
+Size: 3672096
+MD5sum: ab136e39fed0e97b487ab33621752aa0
+SHA1: 648d842a7c2da4a613ef23bfbf5c4aef841beb28
+SHA256: f693482bfae362a1f98264e6cc21f8c7eb7658cc6d767627e177935055ec92d5
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/vtmux
+Description: Drop-in tmux 3.8a replacement in Rust on Ghostty's libghostty-vt
+ vtmux reimplements tmux 3.8a in Rust using Ghostty's libghostty-vt terminal engine: same CLI, config, formats, hooks and control mode, with lower scrollback memory, synchronized frame rendering, and live server upgrades.
+
