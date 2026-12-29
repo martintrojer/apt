@@ -15,6 +15,23 @@ Homepage: https://github.com/martintrojer/mdroots
 Description: Markdown and org language server and CLI with zero-config root discovery
  mdroots is a markdown and org language server and CLI that discovers notebook roots automatically with no init step, no config, and no root markers. It understands zk, Obsidian, marksman, Foam, Dendron, Logseq, org-mode, and plain relative links.
 
+Package: mule
+Version: 0.8.3-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 2052
+Depends: libc6 (>= 2.35)
+Filename: pool/main/m/mule/mule_0.8.3-1_amd64.deb
+Size: 781856
+MD5sum: 8792c82b9d8461df639003ba79190bc8
+SHA1: c4928e94544f533afd0e642b74c81adad2a10106
+SHA256: 9331b195111e52f08f13c8acecb4c2eb9f20c1dbe3ce071af1b707c4b33e805e
+Section: utils
+Priority: optional
+Homepage: https://github.com/mu-crew/mule
+Description: Durable remote SSH jobs, files and agent tools
+ Start a build, test suite, migration, or script on a remote host over SSH, close your laptop, and reconnect later. Jobs stay detached under a private remote tmux server with captured output and real exit codes.
+
 Package: muzzle
 Version: 0.5.4-1
 Architecture: amd64
