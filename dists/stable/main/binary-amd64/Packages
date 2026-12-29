@@ -32,6 +32,78 @@ Homepage: https://github.com/mu-crew/muzzle
 Description: Per-host admission for heavy commands, with a self-tuning run log
  muzzle queues heavy commands (builds, tests, lint gates) for a weighted share of a per-host slot budget so parallel agents do not overload the machine, logs every admitted run, and suggests weights from history. No daemon.
 
+Package: swayward
+Version: 26.10.0~beta.5
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.4.10), libdisplay-info1 (>= 0.1.1), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.21.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libpcre2-8-0 (>= 10.22), libpipewire-0.3-0t64 (>= 0.3.75), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), libwayland-server0, libegl1, python3, mesa-utils | libgl1-mesa-dri
+Recommends: xdg-desktop-portal-gnome, xdg-desktop-portal-gtk, gnome-keyring, xwayland-satellite
+Suggests: waybar, fuzzel, foot, swaylock, swayidle
+Filename: pool/main/s/swayward/swayward_26.10.0-beta.5_amd64.deb
+Size: 26459852
+MD5sum: 02e2612b6e1586ba24d4fc8f4f80a6d4
+SHA1: ac67cd971c5b9971231e5b53c17be0e722a7b3b0
+SHA256: 86b6cdb7d09c69222ce9c043d7b441c53627e23d34e3b9eedab78a2d83c5ac92
+Section: x11
+Priority: optional
+Homepage: https://github.com/swayward-wm/swayward
+Description: i3/sway-compatible Wayland compositor
+ swayward gives you i3's fully nested container tree on a modern Wayland
+ compositor: splits inside splits, tabbed and stacked containers, marks,
+ criteria, the scratchpad, and sway's IPC protocol on SWAYSOCK for
+ compatible clients and scripts.
+ .
+ It is configured in KDL rather than sway's config syntax; the bundled
+ swayward-sway-to-kdl translates an existing sway or i3 config.
+
+Package: swaywardgreet
+Version: 26.10.0~beta.2
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.11.0), libwayland-egl1 (>= 1.15.0), libxkbcommon0 (>= 0.5.0), libwayland-client0, libwayland-egl1, libegl1, libgl1-mesa-dri
+Suggests: greetd
+Filename: pool/main/s/swaywardgreet/swaywardgreet_26.10.0-beta.2_amd64.deb
+Size: 9711354
+MD5sum: add99ef8ced36b85c34c6115ef5d3e1b
+SHA1: 7a542d9fe3c2ec3ee3cab3427ed4662fec45f2b7
+SHA256: 6942799e4357dc30e10cd31811deda6435b56fc08e4789c35e2a0a4c9d82da8a
+Section: x11
+Priority: optional
+Homepage: https://github.com/swayward-wm/swaywardgreet
+Description: Wayland greeter for greetd in the swayward-wm family
+ swaywardgreet is a graphical Wayland greeter for greetd that shares the
+ renderer and KDL visual config syntax of swaywardlock: blurred wallpapers,
+ animated password ring, labels, images, shapes, user/session dropdowns and
+ inline-confirmed power actions.
+ .
+ Includes /usr/libexec/swaywardgreet-session for running inside a locked-down
+ greeter compositor such as swayward, sway or niri.
+
+Package: swaywardlock
+Version: 26.10.0~beta.4
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.6.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.12.0), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libxkbcommon0 (>= 0.5.0), libwayland-client0, libwayland-egl1, libegl1, login, python3, libgl1-mesa-dri
+Suggests: swayidle
+Filename: pool/main/s/swaywardlock/swaywardlock_26.10.0-beta.4_amd64.deb
+Size: 15277030
+MD5sum: 920e69395b47a6f0d23304395b340770
+SHA1: a1605bc52af4529a7c01489077efa5868b406ece
+SHA256: bc0024ac1756a57eb302c266a4a67c0fc5e5dc66d1814c8aa8687599061c3b61
+Section: x11
+Priority: optional
+Homepage: https://github.com/swayward-wm/swaywardlock
+Description: Screen locker for the swayward-wm family
+ swaywardlock locks a Wayland session with ext-session-lock-v1, so it runs
+ on any compositor that implements the protocol. It keeps swaylock's process
+ contract (-f, --ready-fd, SIGUSR1) and aims for hyprlock's feature set:
+ blurred screenshots, labels, images, shapes, an input field, gradients,
+ animations and fingerprint unlock.
+ .
+ It is configured in KDL; the bundled swaywardlock-swaylock-to-kdl and
+ swaywardlock-hyprlock-to-kdl translate an existing swaylock or hyprlock
+ config. Passwords are checked through PAM with the service swaywardlock.
+
 Package: vtmux
 Version: 3.8a.1-1
 Architecture: amd64
