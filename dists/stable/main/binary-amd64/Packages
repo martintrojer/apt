@@ -49,6 +49,23 @@ Homepage: https://github.com/mu-crew/muzzle
 Description: Per-host admission for heavy commands, with a self-tuning run log
  muzzle queues heavy commands (builds, tests, lint gates) for a weighted share of a per-host slot budget so parallel agents do not overload the machine, logs every admitted run, and suggests weights from history. No daemon.
 
+Package: ramble
+Version: 0.5.0-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 10764
+Depends: libc6 (>= 2.35)
+Filename: pool/main/r/ramble/ramble_0.5.0-1_amd64.deb
+Size: 4503628
+MD5sum: 3b1b9db96b8adc96493e348537c08739
+SHA1: 04fb71b4f3125d3f2c5837d292d4ea157164ce68
+SHA256: 1bd07d2c2dd60fc7b952b971b74ae36cb28b790734ced591d0b743714f6e88bb
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/ramble
+Description: Read-only TUI markdown reader with a built-in notebook index
+ ramble is a fast, read-only markdown reader for the terminal with vim keys, wikilink and relative-link navigation, backlinks, full-text search, tags, and live editor-following previews.
+
 Package: swayward
 Version: 26.10.0~beta.5
 Architecture: amd64
