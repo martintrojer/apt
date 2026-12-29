@@ -1,3 +1,20 @@
+Package: debrief
+Version: 0.6.10-1
+Architecture: arm64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 5432
+Depends: libc6 (>= 2.35)
+Filename: pool/main/d/debrief/debrief_0.6.10-1_arm64.deb
+Size: 2593054
+MD5sum: 452d22bb319972865b7e93b983ce332b
+SHA1: 273de7c9cdaef46ecd10f535bc8eb550c0be899f
+SHA256: 59a35c8095c380a6a72987b61782a2c6cba22fa3022ba4dcf07e5ece529a7441
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/debrief
+Description: Catch up with what the agents committed, and answer back
+ debrief is a terminal tool for reading what coding agents committed in git or jj. It tracks unread commits, shows each commit as one highlighted diff, takes line and range comments, and exports them as one markdown review.
+
 Package: mdroots
 Version: 0.4.2-1
 Architecture: arm64
