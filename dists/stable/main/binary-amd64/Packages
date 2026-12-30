@@ -185,6 +185,23 @@ Homepage: https://github.com/martintrojer/ramble
 Description: Read-only TUI markdown reader with a built-in notebook index
  ramble is a fast, read-only markdown reader for the terminal with vim keys, wikilink and relative-link navigation, backlinks, full-text search, tags, and live editor-following previews.
 
+Package: ramble
+Version: 0.5.1-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 11012
+Depends: libc6 (>= 2.35)
+Filename: pool/main/r/ramble/ramble_0.5.1-1_amd64.deb
+Size: 4590742
+MD5sum: c8d1e5df54a23dd3b884289149ad7af8
+SHA1: 5246036b0051e9ca64e9dd63d9bdb732cabfe256
+SHA256: f18eaf2e53424a4bfca5f2657847fd3a839dc1e7060556bcb495c1fe02ebfaa1
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/ramble
+Description: Read-only TUI markdown reader with a built-in notebook index
+ ramble is a fast, read-only markdown reader for the terminal with vim keys, wikilink and relative-link navigation, backlinks, full-text search, tags, and live editor-following previews.
+
 Package: swayward
 Version: 26.10.0~beta.5
 Architecture: amd64
