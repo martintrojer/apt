@@ -32,6 +32,23 @@ Homepage: https://github.com/martintrojer/mdroots
 Description: Markdown and org language server and CLI with zero-config root discovery
  mdroots is a markdown and org language server and CLI that discovers notebook roots automatically with no init step, no config, and no root markers. It understands zk, Obsidian, marksman, Foam, Dendron, Logseq, org-mode, and plain relative links.
 
+Package: mdroots
+Version: 0.4.3-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 6940
+Depends: libc6 (>= 2.35)
+Filename: pool/main/m/mdroots/mdroots_0.4.3-1_amd64.deb
+Size: 2729692
+MD5sum: c3e596052d8cd9f58eed37ef8a10c167
+SHA1: 314ff1c39acd4c139911e10f3c14fc10871cfc00
+SHA256: 4cf5d4ce0b04bbd213e121f6202fec713563a294900a4daa0a9d4eca2ee0c97d
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/mdroots
+Description: Markdown and org language server and CLI with zero-config root discovery
+ mdroots is a markdown and org language server and CLI that discovers notebook roots automatically with no init step, no config, and no root markers. It understands zk, Obsidian, marksman, Foam, Dendron, Logseq, org-mode, and plain relative links.
+
 Package: mu3
 Version: 0.2.5-1
 Architecture: amd64
