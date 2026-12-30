@@ -83,6 +83,23 @@ Homepage: https://github.com/mu-crew/mule
 Description: Durable remote SSH jobs, files and agent tools
  Start a build, test suite, migration, or script on a remote host over SSH, close your laptop, and reconnect later. Jobs stay detached under a private remote tmux server with captured output and real exit codes.
 
+Package: mule
+Version: 0.8.4-1
+Architecture: arm64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 3528
+Depends: libc6 (>= 2.35)
+Filename: pool/main/m/mule/mule_0.8.4-1_arm64.deb
+Size: 1034838
+MD5sum: 88c0cdc3abba47c572e483ed35df34d1
+SHA1: 91dc8a4f76790f3ff60afbe1bfa69440675d1935
+SHA256: 67d6269f728a8271226ab9575445ed200881d7196497341e4e0e859bfb41388a
+Section: utils
+Priority: optional
+Homepage: https://github.com/mu-crew/mule
+Description: Durable remote SSH jobs, files and agent tools
+ Start a build, test suite, migration, or script on a remote host over SSH, close your laptop, and reconnect later. Jobs stay detached under a private remote tmux server with captured output and real exit codes.
+
 Package: muzzle
 Version: 0.5.4-1
 Architecture: arm64
