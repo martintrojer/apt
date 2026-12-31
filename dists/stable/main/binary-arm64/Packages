@@ -219,6 +219,23 @@ Homepage: https://github.com/mu-crew/muzzle
 Description: Per-host admission for heavy commands, with a self-tuning run log
  muzzle queues heavy commands (builds, tests, lint gates) for a weighted share of a per-host slot budget so parallel agents do not overload the machine, logs every admitted run, and suggests weights from history. No daemon.
 
+Package: muzzle
+Version: 0.5.6-1
+Architecture: arm64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 3788
+Depends: libc6 (>= 2.35)
+Filename: pool/main/m/muzzle/muzzle_0.5.6-1_arm64.deb
+Size: 1428230
+MD5sum: 055cc326d349ec7abe54eed2ec06b54f
+SHA1: bb0dd2ec92df27625fa06a676714f37582896baf
+SHA256: 48f7d7456bb8e23ef56fcccb0de25b3c27efdee905959b83c14da3f2d8106409
+Section: utils
+Priority: optional
+Homepage: https://github.com/mu-crew/muzzle
+Description: Per-host admission for heavy commands, with a self-tuning run log
+ muzzle queues heavy commands (builds, tests, lint gates) for a weighted share of a per-host slot budget so parallel agents do not overload the machine, logs every admitted run, and suggests weights from history. No daemon.
+
 Package: ramble
 Version: 0.5.0-1
 Architecture: arm64
