@@ -117,6 +117,23 @@ Homepage: https://github.com/mu-crew/mu3
 Description: Durable crew-coordination state machine for T3 Code
  mu3 adds a durable coordination layer underneath T3 Code: a unit DAG, cross-family review gates, wave and tournament dispositions, git-verified 4-rung landing proof, a default-on Close Guard, and managed fallback worktrees.
 
+Package: mu3
+Version: 0.2.7-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 4820
+Depends: libc6 (>= 2.35)
+Filename: pool/main/m/mu3/mu3_0.2.7-1_amd64.deb
+Size: 1885890
+MD5sum: b786dcd678383a5771c680749e21777d
+SHA1: 2ae86ac38d1019976262b88aea91db5bb5f617bb
+SHA256: 5ee9ab2f8f3d7a6b84204c39f6d0f3e498b5d4810486bd8221a862e6c992a103
+Section: utils
+Priority: optional
+Homepage: https://github.com/mu-crew/mu3
+Description: Durable crew-coordination state machine for T3 Code
+ mu3 adds a durable coordination layer underneath T3 Code: a unit DAG, cross-family review gates, wave and tournament dispositions, git-verified 4-rung landing proof, a default-on Close Guard, and managed fallback worktrees.
+
 Package: mule
 Version: 0.8.3-1
 Architecture: amd64
