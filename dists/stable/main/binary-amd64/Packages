@@ -337,6 +337,29 @@ Description: Wayland greeter for greetd in the swayward-wm family
  Includes /usr/libexec/swaywardgreet-session for running inside a locked-down
  greeter compositor such as swayward, sway or niri.
 
+Package: swaywardgreet
+Version: 26.12.1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Depends: libc6 (>= 2.39), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.12.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.11.0), libwayland-egl1 (>= 1.15.0), libxkbcommon0 (>= 0.5.0), libwayland-client0, libwayland-egl1, libegl1, libgl1-mesa-dri
+Suggests: greetd
+Filename: pool/main/s/swaywardgreet/swaywardgreet_26.12.1_amd64.deb
+Size: 9610054
+MD5sum: e7275fe51bc791c12af5504f811baf51
+SHA1: c4bdd281981e347184acf4545cf295d1024e6cd1
+SHA256: f1622d09d3684bf2f7f0cf2849ccb66543af8e864e2cfb84215e500ad6df6275
+Section: x11
+Priority: optional
+Homepage: https://github.com/swayward-wm/swaywardgreet
+Description: Wayland greeter for greetd in the swayward-wm family
+ swaywardgreet is a graphical Wayland greeter for greetd that shares the
+ renderer and KDL visual config syntax of swaywardlock: blurred wallpapers,
+ animated password ring, labels, images, shapes, user/session dropdowns and
+ inline-confirmed power actions.
+ .
+ Includes /usr/libexec/swaywardgreet-session for running inside a locked-down
+ greeter compositor such as swayward, sway or niri.
+
 Package: swaywardlock
 Version: 26.10.0~beta.4
 Architecture: amd64
