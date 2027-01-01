@@ -304,6 +304,23 @@ Homepage: https://github.com/martintrojer/ramble
 Description: Read-only TUI markdown reader with a built-in notebook index
  ramble is a fast, read-only markdown reader for the terminal with vim keys, wikilink and relative-link navigation, backlinks, full-text search, tags, and live editor-following previews.
 
+Package: vecgrep
+Version: 0.10.2-1
+Architecture: arm64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 118356
+Depends: libc6 (>= 2.38), libstdc++6
+Filename: pool/main/v/vecgrep/vecgrep_0.10.2-1_arm64.deb
+Size: 92514592
+MD5sum: a2d4d4fa9c24815b5dc1371079f35a89
+SHA1: cb4408a941abb2faf9ad3faeb0f6b6eb3a362b22
+SHA256: 7d0d3072ba261926611bd174256489db43cb51645f6b63b29b23ed2b0124f836
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/vecgrep
+Description: Semantic grep — like ripgrep, but with vector search
+ Local-first semantic code search CLI, TUI, and HTTP server powered by an embedded ONNX model and SQLite vector search.
+
 Package: vtmux
 Version: 3.8a.1-1
 Architecture: arm64

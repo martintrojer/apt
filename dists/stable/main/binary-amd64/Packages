@@ -544,6 +544,23 @@ Description: Screen locker for the swayward-wm family
  swaywardlock-hyprlock-to-kdl translate an existing swaylock or hyprlock
  config. Passwords are checked through PAM with the service swaywardlock.
 
+Package: vecgrep
+Version: 0.10.2-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 117972
+Depends: libc6 (>= 2.38), libstdc++6
+Filename: pool/main/v/vecgrep/vecgrep_0.10.2-1_amd64.deb
+Size: 91756140
+MD5sum: 547a463a35151b9c08cbfddbd9ca7608
+SHA1: 5c9b301178e3eb435a1cce1f3a671a31cfd20c4b
+SHA256: f4123609eb3440d302fc6241bb2a1e0db9bcdbfdfe069075c2a935b06fe4b289
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/vecgrep
+Description: Semantic grep — like ripgrep, but with vector search
+ Local-first semantic code search CLI, TUI, and HTTP server powered by an embedded ONNX model and SQLite vector search.
+
 Package: vtmux
 Version: 3.8a.1-1
 Architecture: amd64
