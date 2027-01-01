@@ -10,8 +10,8 @@
 </head>
 <body>
   <h1>martintrojer APT repository</h1>
-  <p>Debian and Ubuntu (glibc &ge; 2.35: Ubuntu 22.04+, Debian 12+), <code>amd64</code> and <code>arm64</code>.</p>
-  <p>Available packages: <code>debrief mdroots mu3 mule muzzle ramble swayward swaywardgreet swaywardlock vtmux</code></p>
+  <p>Debian and Ubuntu (supported releases and architectures vary by package).</p>
+  <p>Available packages: <code>carddown debrief mdroots mu3 mule muzzle ramble swayward swaywardgreet swaywardlock vtmux</code></p>
   <pre><code>curl -fsSL https://martintrojer.github.io/apt/martintrojer.gpg | sudo tee /usr/share/keyrings/martintrojer.gpg &gt;/dev/null
 cat &lt;&lt;'EOT' | sudo tee /etc/apt/sources.list.d/martintrojer.sources &gt;/dev/null
 Types: deb
@@ -20,6 +20,6 @@ Suites: stable
 Components: main
 Signed-By: /usr/share/keyrings/martintrojer.gpg
 EOT
-sudo apt update &amp;&amp; sudo apt install vtmux</code></pre>
+sudo apt update &amp;&amp; sudo apt install &lt;package&gt;</code></pre>
 </body>
 </html>

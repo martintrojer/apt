@@ -1,3 +1,20 @@
+Package: carddown
+Version: 0.4.2-1
+Architecture: amd64
+Maintainer: Martin Trojer <martin.trojer@gmail.com>
+Installed-Size: 7188
+Depends: libc6 (>= 2.35)
+Filename: pool/main/c/carddown/carddown_0.4.2-1_amd64.deb
+Size: 2242428
+MD5sum: bda96f2c484a4c0c6ae1c522caf797a9
+SHA1: 1c7bb38e7f9038ba73022b5f014dd5b4c6f16a7d
+SHA256: 14857e8eb6ca04911beb69c3b93a886f4198dbf92a7a49cf190226e1a5cf4ff7
+Section: utils
+Priority: optional
+Homepage: https://github.com/martintrojer/carddown
+Description: Spaced repetition flashcards for your markdown notes
+ A CLI flashcard system with spaced repetition (SM2, SM5, Simple8) that lives in your markdown/text files backed by a local SQLite database.
+
 Package: debrief
 Version: 0.6.10-1
 Architecture: amd64
